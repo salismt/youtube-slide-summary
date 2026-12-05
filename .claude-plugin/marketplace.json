@@ -1,0 +1,14 @@
+{
+  "name": "youtube-slide-summary",
+  "description": "The youtube-slide-summary skill by salismt. All of salismt's skills: salismt/skills.",
+  "owner": {"name": "salismt", "url": "https://github.com/salismt"},
+  "plugins": [
+    {
+      "name": "youtube-slide-summary",
+      "source": "./",
+      "description": "Turn a YouTube talk with slides into a verified slide-by-slide Google Doc with a screenshot of every slide.",
+      "category": "productivity",
+      "tags": ["youtube", "summary", "slides", "screenshots", "google-docs"]
+    }
+  ]
+}

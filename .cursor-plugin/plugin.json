@@ -1,0 +1,9 @@
+{
+  "name": "youtube-slide-summary",
+  "version": "0.1.0",
+  "description": "Turn a YouTube talk with slides into a verified slide-by-slide summary in Google Docs, with a real screenshot of every slide, clickable timestamps, numbers read off the slides and claims checked against the transcript.",
+  "author": {"name": "salismt"},
+  "repository": "https://github.com/salismt/youtube-slide-summary",
+  "keywords": ["youtube", "summary", "slides", "screenshots", "google-docs", "talks"],
+  "license": "MIT"
+}
